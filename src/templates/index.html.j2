@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cloud Icon Library</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      /* ── Terracotta scale ─────────────────────── */
+      --t950: #140a06;
+      --t900: #1e0e08;
+      --t850: #2a1510;
+      --t800: #351b14;
+      --t750: #42221a;
+      --t700: #522b21;
+      --t600: #6e3828;
+      --t500: #8c4a35;
+      --t400: #b06040;   /* primary accent */
+      --t350: #c47250;
+      --t300: #d4845e;
+      --t200: #e8aa8a;
+      --t150: #f0c4aa;
+      --t100: #f7ddd0;
+      --t050: #fdf3ee;
+
+      /* ── Semantic tokens ─────────────────────── */
+      --bg:          var(--t950);
+      --surface-0:   var(--t900);   /* cards */
+      --surface-1:   var(--t850);   /* toolbar / header */
+      --surface-2:   var(--t800);   /* inputs / selects */
+      --surface-3:   var(--t750);   /* hover states */
+      --border:      var(--t700);
+      --border-sub:  rgba(82,43,33,.6);
+      --text-hi:     #faf0eb;
+      --text:        #e8d4cb;
+      --text-lo:     #b89088;
+      --text-muted:  #7a5448;
+
+      --accent:      var(--t350);
+      --accent-dim:  rgba(196,114,80,.18);
+      --accent-glow: rgba(196,114,80,.35);
+
+      /* Platform colours — warm-shifted to match palette */
+      --aws:         #ffaa33;
+      --aws-dim:     rgba(255,170,51,.15);
+      --azure:       #6ab4f5;
+      --azure-dim:   rgba(106,180,245,.15);
+      --gcp:         #7ec8a0;
+      --gcp-dim:     rgba(126,200,160,.15);
+
+      --r:    7px;
+      --r-sm: 5px;
+      --font: 'Inter', sans-serif;
+      --mono: 'JetBrains Mono', monospace;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font);
+      min-height: 100vh;
+      font-size: 14px;
+    }
+
+    /* Subtle vignette gradient */
+    body::after {
+      content: '';
+      position: fixed; inset: 0; pointer-events: none; z-index: 0;
+      background:
+        radial-gradient(ellipse 70% 50% at 0% 0%,   rgba(176,96,64,.12) 0%, transparent 55%),
+        radial-gradient(ellipse 50% 40% at 100% 100%, rgba(82,43,33,.18) 0%, transparent 55%);
+    }
+
+    .wrap {
+      position: relative; z-index: 1;
+      max-width: 1440px; margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    /* ════════════════════════════════════════
+       HEADER
+    ════════════════════════════════════════ */
+    header {
+      display: flex; align-items: center;
+      justify-content: space-between; flex-wrap: wrap; gap: 12px;
+      padding: 20px 0 18px;
+      border-bottom: 1px solid var(--border-sub);
+      margin-bottom: 20px;
+    }
+
+    .brand {
+      display: flex; align-items: center; gap: 12px;
+    }
+
+    .brand-mark {
+      width: 36px; height: 36px;
+      background: linear-gradient(135deg, var(--t600), var(--t500));
+      border: 1px solid var(--t500);
+      border-radius: var(--r);
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    .brand-mark svg { width: 18px; height: 18px; color: var(--t150); }
+
+    .brand-info h1 {
+      font-size: 1rem; font-weight: 700;
+      letter-spacing: -.015em; color: var(--text-hi);
+      line-height: 1.2;
+    }
+    .brand-info p {
+      font-family: var(--mono); font-size: .65rem;
+      color: var(--text-muted); letter-spacing: .06em;
+      margin-top: 1px;
+    }
+
+    .header-right { display: flex; align-items: center; gap: 8px; }
+
+    .pill {
+      font-family: var(--mono); font-size: .65rem;
+      background: var(--surface-2); border: 1px solid var(--border);
+      color: var(--text-lo); padding: 3px 9px; border-radius: 20px;
+    }
+
+    /* ════════════════════════════════════════
+       TOOLBAR
+    ════════════════════════════════════════ */
+    .toolbar {
+      display: flex; align-items: center; gap: 6px;
+      flex-wrap: wrap;
+      background: var(--surface-1);
+      border: 1px solid var(--border-sub);
+      border-radius: var(--r);
+      padding: 10px 12px;
+      margin-bottom: 24px;
+    }
+
+    .sep {
+      width: 1px; height: 20px;
+      background: var(--border);
+      flex-shrink: 0; margin: 0 2px;
+    }
+
+    /* Search input */
+    .search-box { flex: 1 1 180px; position: relative; }
+    .search-box svg {
+      position: absolute; left: 9px; top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-muted); pointer-events: none;
+      width: 13px; height: 13px;
+    }
+    #search {
+      width: 100%;
+      background: var(--surface-2); border: 1px solid var(--border);
+      border-radius: var(--r-sm); color: var(--text);
+      font-family: var(--mono); font-size: .72rem;
+      padding: 6px 10px 6px 30px;
+      outline: none; transition: border-color .15s;
+    }
+    #search::placeholder { color: var(--text-muted); }
+    #search:focus { border-color: var(--accent); }
+
+    /* Platform tabs */
+    .tabs { display: flex; gap: 3px; }
+    .tab {
+      font-family: var(--mono); font-size: .68rem; font-weight: 500;
+      padding: 5px 11px; border-radius: var(--r-sm);
+      border: 1px solid transparent;
+      background: none; color: var(--text-muted);
+      cursor: pointer; transition: all .13s; white-space: nowrap;
+    }
+    .tab:hover { color: var(--text-lo); background: var(--surface-2); }
+    .tab.active                 { background: var(--surface-3); border-color: var(--border); color: var(--text); }
+    .tab.active[data-p="aws"]   { color: var(--aws);   border-color: rgba(255,170,51,.4);  background: var(--aws-dim); }
+    .tab.active[data-p="azure"] { color: var(--azure); border-color: rgba(106,180,245,.4); background: var(--azure-dim); }
+    .tab.active[data-p="gcp"]   { color: var(--gcp);   border-color: rgba(126,200,160,.4); background: var(--gcp-dim); }
+
+    /* Category dropdown */
+    .cat-wrap { position: relative; }
+    #cat-select {
+      appearance: none; -webkit-appearance: none;
+      background: var(--surface-2)
+        url("data:image/svg+xml,%3Csvg width='9' height='5' viewBox='0 0 9 5' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1l3.5 3L8 1' stroke='%237a5448' stroke-width='1.3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E")
+        no-repeat right 8px center;
+      border: 1px solid var(--border);
+      border-radius: var(--r-sm); color: var(--text-lo);
+      font-family: var(--mono); font-size: .68rem;
+      padding: 5px 26px 5px 10px;
+      outline: none; cursor: pointer;
+      min-width: 140px; max-width: 190px;
+      transition: border-color .15s;
+    }
+    #cat-select:focus { border-color: var(--accent); }
+    #cat-select option { background: #2a1510; }
+
+    /* Copy-as mode group */
+    .mode-group { display: flex; align-items: center; gap: 5px; margin-left: auto; }
+    .mode-label {
+      font-family: var(--mono); font-size: .62rem;
+      color: var(--text-muted); white-space: nowrap;
+      letter-spacing: .05em;
+    }
+    .mode-btns {
+      display: flex;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: var(--r-sm);
+      overflow: hidden;
+    }
+    .modeBtn {
+      font-family: var(--mono); font-size: .66rem; font-weight: 500;
+      padding: 5px 10px;
+      background: none; border: none; border-right: 1px solid var(--border);
+      color: var(--text-muted); cursor: pointer; white-space: nowrap;
+      transition: background .13s, color .13s;
+    }
+    .modeBtn:last-child { border-right: none; }
+    .modeBtn:hover { background: var(--surface-3); color: var(--text-lo); }
+    .modeBtn.active { background: var(--t600); color: var(--t150); }
+
+    /* ════════════════════════════════════════
+       PLATFORM SECTION
+    ════════════════════════════════════════ */
+    .platform-section { margin-bottom: 44px; }
+
+    .platform-hd {
+      display: flex; align-items: center; gap: 10px;
+      padding: 9px 14px; margin-bottom: 18px;
+      background: var(--surface-1);
+      border: 1px solid var(--border-sub);
+      border-radius: var(--r);
+      border-left: 3px solid var(--border);
+    }
+    .platform-hd[data-p="aws"]   { border-left-color: var(--aws); }
+    .platform-hd[data-p="azure"] { border-left-color: var(--azure); }
+    .platform-hd[data-p="gcp"]   { border-left-color: var(--gcp); }
+
+    .p-label {
+      font-family: var(--mono); font-size: .78rem; font-weight: 600;
+      letter-spacing: .06em;
+    }
+    .p-label[data-p="aws"]   { color: var(--aws); }
+    .p-label[data-p="azure"] { color: var(--azure); }
+    .p-label[data-p="gcp"]   { color: var(--gcp); }
+
+    .p-pill {
+      font-family: var(--mono); font-size: .6rem;
+      color: var(--text-muted); background: var(--surface-2);
+      border: 1px solid var(--border); padding: 2px 7px; border-radius: 3px;
+    }
+
+    /* ════════════════════════════════════════
+       CATEGORY
+    ════════════════════════════════════════ */
+    .cat-section { margin-bottom: 24px; }
+
+    .cat-hd {
+      display: flex; align-items: center; gap: 8px;
+      margin-bottom: 9px;
+      font-family: var(--mono); font-size: .6rem; font-weight: 600;
+      letter-spacing: .1em; text-transform: uppercase;
+      color: var(--text-muted);
+    }
+    .cat-hd::after {
+      content: ''; flex: 1; height: 1px;
+      background: var(--border-sub);
+    }
+    .cat-n {
+      font-size: .58rem; padding: 1px 5px;
+      background: var(--surface-2); border: 1px solid var(--border);
+      border-radius: 3px; color: var(--text-muted);
+    }
+
+    /* ════════════════════════════════════════
+       GRID + CARD
+    ════════════════════════════════════════ */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
+      gap: 5px;
+    }
+
+    .card {
+      background: var(--surface-0);
+      border: 1px solid var(--border-sub);
+      border-radius: var(--r);
+      padding: 13px 7px 9px;
+      display: flex; flex-direction: column;
+      align-items: center; gap: 7px;
+      cursor: pointer; position: relative; overflow: hidden;
+      user-select: none;
+      transition: background .12s, border-color .12s,
+                  transform .12s, box-shadow .12s;
+    }
+    .card:hover {
+      background: var(--surface-1);
+      border-color: var(--border);
+      transform: translateY(-1px);
+      box-shadow: 0 3px 10px rgba(0,0,0,.35);
+    }
+    .card:hover .hover-overlay { opacity: 1; }
+
+    .card.flash {
+      border-color: var(--accent);
+      animation: flash-ring .38s ease forwards;
+    }
+    @keyframes flash-ring {
+      0%   { box-shadow: 0 0 0 0 var(--accent-glow); }
+      60%  { box-shadow: 0 0 0 6px var(--accent-dim); }
+      100% { box-shadow: 0 0 0 6px transparent; }
+    }
+
+    .card.is-copying { pointer-events: none; }
+    .card.is-copying .hover-overlay { opacity: 1; }
+    .card.is-copying .ov-copy  { display: none; }
+    .card.is-copying .ov-spin  { display: flex !important; }
+
+    .img-wrap {
+      width: 42px; height: 42px;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .img-wrap img {
+      max-width: 100%; max-height: 100%;
+      object-fit: contain;
+      /* crossorigin set in HTML so canvas.toBlob() doesn't taint */
+    }
+    .img-broken {
+      width: 26px; height: 26px;
+      background: var(--surface-2); border-radius: 4px;
+      display: flex; align-items: center; justify-content: center;
+      color: var(--text-muted); font-size: 11px;
+    }
+
+    .icon-name {
+      font-family: var(--mono); font-size: .57rem;
+      color: var(--text-lo); text-align: center;
+      line-height: 1.3; word-break: break-word; width: 100%;
+    }
+
+    /* Hover overlay */
+    .hover-overlay {
+      position: absolute; inset: 0;
+      background: rgba(20,10,6,.87);
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: 5px;
+      opacity: 0; transition: opacity .12s;
+    }
+    .ov-copy {
+      display: flex; flex-direction: column;
+      align-items: center; gap: 4px;
+    }
+    .ov-copy svg { width: 15px; height: 15px; color: var(--accent); }
+    .ov-copy span {
+      font-family: var(--mono); font-size: .57rem;
+      color: var(--accent); letter-spacing: .07em;
+    }
+    .ov-spin {
+      display: none;
+      animation: spin .65s linear infinite;
+    }
+    .ov-spin svg { width: 16px; height: 16px; color: var(--text-lo); }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    /* ════════════════════════════════════════
+       EMPTY / NO RESULTS
+    ════════════════════════════════════════ */
+    .no-results {
+      padding: 48px 20px; text-align: center;
+      font-family: var(--mono); font-size: .75rem; color: var(--text-muted);
+    }
+    .no-results code {
+      background: var(--surface-2); padding: 1px 5px;
+      border-radius: 3px; color: var(--text-lo);
+    }
+
+    /* ════════════════════════════════════════
+       TOAST
+    ════════════════════════════════════════ */
+    #toast {
+      position: fixed; bottom: 22px; left: 50%;
+      transform: translateX(-50%) translateY(10px);
+      background: var(--surface-1);
+      border: 1px solid var(--border);
+      color: var(--text-lo);
+      font-family: var(--mono); font-size: .7rem;
+      padding: 7px 14px 7px 11px;
+      border-radius: var(--r);
+      opacity: 0; transition: opacity .18s, transform .18s;
+      white-space: nowrap; pointer-events: none; z-index: 9999;
+      display: flex; align-items: center; gap: 8px;
+      max-width: 90vw; overflow: hidden; text-overflow: ellipsis;
+    }
+    #toast.show {
+      opacity: 1; transform: translateX(-50%) translateY(0);
+    }
+    .toast-dot {
+      width: 6px; height: 6px; border-radius: 50%;
+      background: var(--accent); flex-shrink: 0;
+    }
+    .toast-dot.err { background: #e06060; }
+
+    /* ════════════════════════════════════════
+       FOOTER
+    ════════════════════════════════════════ */
+    footer {
+      border-top: 1px solid var(--border-sub);
+      padding: 16px 0; margin-top: 12px;
+      display: flex; align-items: center;
+      justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    }
+    footer span {
+      font-family: var(--mono); font-size: .62rem; color: var(--text-muted);
+    }
+    footer code {
+      background: var(--surface-2); border: 1px solid var(--border);
+      padding: 2px 6px; border-radius: 3px; color: var(--text-lo);
+    }
+  </style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- ── Header ───────────────────────────────────────── -->
+  <header>
+    <div class="brand">
+      <div class="brand-mark">
+        <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <path d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"/>
+        </svg>
+      </div>
+      <div class="brand-info">
+        <h1>Cloud Icon Library</h1>
+        <p>AWS · AZURE · GCP</p>
+      </div>
+    </div>
+    <div class="header-right">
+      <span class="pill" id="total-pill">{{ total }} icons</span>
+    </div>
+  </header>
+
+  <!-- ── Toolbar ──────────────────────────────────────── -->
+  <div class="toolbar">
+    <div class="search-box">
+      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+      </svg>
+      <input id="search" type="text" placeholder="Search icons…" autocomplete="off" spellcheck="false" />
+    </div>
+
+    <div class="sep"></div>
+
+    <div class="tabs" id="tabs">
+      <button class="tab active" data-p="all">ALL</button>
+      {% for p in platforms %}
+      <button class="tab" data-p="{{ p }}">{{ p | upper }}</button>
+      {% endfor %}
+    </div>
+
+    <div class="sep"></div>
+
+    <div class="cat-wrap">
+      <select id="cat-select">
+        <option value="">All categories</option>
+        {% for p in platforms %}
+          {% for cat in grouped[p].keys() %}
+        <option value="{{ cat }}" data-platform="{{ p }}">{{ p | upper }} / {{ cat }}</option>
+          {% endfor %}
+        {% endfor %}
+      </select>
+    </div>
+
+    <div class="mode-group">
+      <span class="mode-label">COPY AS</span>
+      <div class="mode-btns" id="modes">
+        <button class="modeBtn active" data-m="image">IMAGE</button>
+        <button class="modeBtn" data-m="img">&lt;img&gt;</button>
+        <button class="modeBtn" data-m="path">PATH</button>
+        <button class="modeBtn" data-m="md">MD</button>
+        <button class="modeBtn" data-m="url">URL</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Icon grid ─────────────────────────────────────── -->
+  <div id="root">
+    {% for platform in platforms %}
+    {% set p_grouped = grouped[platform] %}
+    {% set p_total   = manifest[platform] | length %}
+
+    <div class="platform-section" data-platform="{{ platform }}">
+      <div class="platform-hd" data-p="{{ platform }}">
+        <span class="p-label" data-p="{{ platform }}">{{ platform | upper }}</span>
+        <span class="p-pill">{{ p_total }} icons</span>
+      </div>
+
+      {% if p_grouped %}
+        {% for category, icons in p_grouped.items() %}
+        <div class="cat-section" data-platform="{{ platform }}" data-category="{{ category }}">
+          <div class="cat-hd">
+            {{ category }}
+            <span class="cat-n">{{ icons | length }}</span>
+          </div>
+          <div class="grid">
+            {% for icon in icons %}
+            <div class="card"
+                 data-p="{{ platform }}"
+                 data-cat="{{ category | lower }}"
+                 data-label="{{ icon.label | lower }}"
+                 data-file="{{ icon.file | lower }}"
+                 data-path="{{ icon.path }}"
+                 data-ext="{{ icon.ext }}"
+                 data-name="{{ icon.label }}"
+                 title="{{ icon.label }}  ·  {{ category }}">
+              <div class="img-wrap">
+                <img src="{{ icon.path }}"
+                     alt="{{ icon.label }}"
+                     loading="lazy"
+                     crossorigin="anonymous" />
+              </div>
+              <div class="icon-name">{{ icon.label }}</div>
+              <div class="hover-overlay">
+                <div class="ov-copy">
+                  <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <rect x="9" y="9" width="13" height="13" rx="2"/>
+                    <path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/>
+                  </svg>
+                  <span>COPY</span>
+                </div>
+                <div class="ov-spin">
+                  <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/>
+                  </svg>
+                </div>
+              </div>
+            </div>
+            {% endfor %}
+          </div>
+        </div>
+        {% endfor %}
+      {% else %}
+        <div class="no-results">
+          No icons found in <code>public/icons/{{ platform }}/</code>
+        </div>
+      {% endif %}
+    </div>
+    {% endfor %}
+  </div>
+
+  <div id="no-results-global" class="no-results" style="display:none">
+    No icons match your search.
+  </div>
+
+  <footer>
+    <span>Click any icon to copy &nbsp;·&nbsp; mode: <span id="mode-lbl">IMAGE</span></span>
+    <span>Rebuild: <code>python build.py</code></span>
+  </footer>
+</div>
+
+<!-- Toast -->
+<div id="toast">
+  <span class="toast-dot" id="toast-dot"></span>
+  <span id="toast-msg"></span>
+</div>
+
+<script>
+// ── State ───────────────────────────────────────────────
+let filterPlatform = 'all';
+let filterCat      = '';
+let query          = '';
+let copyMode       = 'image';
+
+const MODE_LABELS = {
+  image: 'IMAGE', img: '<IMG>', path: 'PATH', md: 'MARKDOWN', url: 'URL'
+};
+
+// ── Image copy (works on GitHub Pages same-origin) ───────
+//
+// Strategy:
+//   1. fetch() the image URL as a blob  →  no canvas tainting, works for
+//      same-origin SVG/PNG on GitHub Pages even without crossorigin attr
+//   2. Write the blob via ClipboardItem  →  modern browsers (Chrome 97+,
+//      Edge 97+, Safari 16.4+, Firefox 127+)
+//   3. If ClipboardItem is unavailable, draw to canvas and toBlob() it
+//      (older browsers / Firefox <127)
+//   4. If everything fails, fall back to copying the URL as text
+
+async function fetchBlob(url) {
+  // Same-origin fetch to avoid CORS issues with GitHub Pages
+  const res = await fetch(url, { mode: 'same-origin' });
+  if (!res.ok) throw new Error('fetch failed');
+  return res.blob();
+}
+
+async function canvasBlob(imgEl) {
+  const SIZE = 256;
+  const c    = document.createElement('canvas');
+  c.width    = SIZE; c.height = SIZE;
+  const ctx  = c.getContext('2d');
+  ctx.clearRect(0, 0, SIZE, SIZE);
+  const s = Math.min(SIZE / imgEl.naturalWidth, SIZE / imgEl.naturalHeight);
+  const w = imgEl.naturalWidth  * s;
+  const h = imgEl.naturalHeight * s;
+  ctx.drawImage(imgEl, (SIZE - w) / 2, (SIZE - h) / 2, w, h);
+  return new Promise((res, rej) =>
+    c.toBlob(b => b ? res(b) : rej(new Error('toBlob null')), 'image/png')
+  );
+}
+
+async function copyAsImage(card) {
+  const imgEl  = card.querySelector('img');
+  const path   = card.dataset.path;
+
+  if (!imgEl || !imgEl.complete || imgEl.naturalWidth === 0) {
+    showToast('Image not loaded yet — try again', true); return;
+  }
+
+  card.classList.add('is-copying');
+
+  try {
+    let blob;
+
+    // Attempt 1: fetch-based (same-origin, no canvas taint)
+    try {
+      blob = await fetchBlob(path);
+      // Normalise SVG to PNG via canvas so it pastes everywhere
+      if (blob.type === 'image/svg+xml') {
+        blob = await canvasBlob(imgEl);
+      }
+    } catch {
+      // Attempt 2: canvas from <img> element
+      blob = await canvasBlob(imgEl);
+    }
+
+    if (typeof ClipboardItem !== 'undefined') {
+      await navigator.clipboard.write([
+        new ClipboardItem({ 'image/png': blob })
+      ]);
+      showToast(`Copied  ${card.dataset.name}`);
+    } else {
+      // Firefox <127: no ClipboardItem — save blob as object URL, copy URL
+      const objUrl = URL.createObjectURL(blob);
+      await navigator.clipboard.writeText(objUrl);
+      setTimeout(() => URL.revokeObjectURL(objUrl), 120_000);
+      showToast(`Image URL copied (ClipboardItem unavailable in this browser)`);
+    }
+
+  } catch (err) {
+    // Last resort: copy the path as text
+    try {
+      await navigator.clipboard.writeText(path);
+      showToast('Browser blocked image copy — path copied instead', true);
+    } catch {
+      showToast('Copy failed — check browser permissions', true);
+    }
+  } finally {
+    card.classList.remove('is-copying');
+    card.classList.add('flash');
+    setTimeout(() => card.classList.remove('flash'), 600);
+  }
+}
+
+// ── Text copy ────────────────────────────────────────────
+async function copyAsText(card, mode) {
+  const path = card.dataset.path;
+  const name = card.dataset.name;
+  const base = location.href.replace(/\/?(?:index\.html)?$/, '').replace(/\/$/, '');
+
+  const text = {
+    img:  `<img src="${path}" alt="${name}" width="48" height="48" />`,
+    path: path,
+    md:   `![${name}](${path})`,
+    url:  `${base}/${path}`,
+  }[mode];
+
+  try {
+    await navigator.clipboard.writeText(text);
+  } catch {
+    const ta = document.createElement('textarea');
+    ta.value = text; ta.style.cssText = 'position:fixed;opacity:0;top:0;left:0';
+    document.body.appendChild(ta); ta.select();
+    document.execCommand('copy'); document.body.removeChild(ta);
+  }
+
+  card.classList.add('flash');
+  setTimeout(() => card.classList.remove('flash'), 600);
+
+  const preview = text.length > 58 ? text.slice(0, 55) + '…' : text;
+  showToast(preview);
+}
+
+// ── Dispatch ─────────────────────────────────────────────
+function doCopy(card) {
+  if (copyMode === 'image') copyAsImage(card);
+  else                      copyAsText(card, copyMode);
+}
+
+// ── Toast ─────────────────────────────────────────────────
+let _toastTimer;
+function showToast(msg, isError = false) {
+  const el   = document.getElementById('toast');
+  const dot  = document.getElementById('toast-dot');
+  const msgEl= document.getElementById('toast-msg');
+  msgEl.textContent = msg;
+  dot.className = 'toast-dot' + (isError ? ' err' : '');
+  el.classList.add('show');
+  clearTimeout(_toastTimer);
+  _toastTimer = setTimeout(() => el.classList.remove('show'), 2600);
+}
+
+// ── Filter ────────────────────────────────────────────────
+function applyFilters() {
+  const q = query.trim().toLowerCase();
+
+  document.querySelectorAll('.platform-section').forEach(ps => {
+    const pMatch = filterPlatform === 'all' || filterPlatform === ps.dataset.platform;
+    ps.hidden = !pMatch;
+    if (!pMatch) return;
+
+    ps.querySelectorAll('.cat-section').forEach(cs => {
+      const cMatch = !filterCat || filterCat === cs.dataset.category;
+      if (!cMatch) { cs.hidden = true; return; }
+
+      let any = false;
+      cs.querySelectorAll('.card').forEach(card => {
+        const show = !q
+          || card.dataset.label.includes(q)
+          || card.dataset.file.includes(q);
+        card.hidden = !show;
+        if (show) any = true;
+      });
+      cs.hidden = !any;
+    });
+  });
+
+  const anyVisible = [...document.querySelectorAll('.platform-section')]
+    .some(ps => !ps.hidden &&
+      [...ps.querySelectorAll('.cat-section')].some(cs => !cs.hidden));
+  document.getElementById('no-results-global').style.display =
+    anyVisible ? 'none' : 'block';
+}
+
+// ── Sync category dropdown with platform tab ──────────────
+function syncCatDropdown() {
+  const sel = document.getElementById('cat-select');
+  [...sel.options].forEach(opt => {
+    if (!opt.value) return;
+    opt.hidden = filterPlatform !== 'all' && opt.dataset.platform !== filterPlatform;
+  });
+  if (filterCat) {
+    const cur = [...sel.options].find(o => o.value === filterCat);
+    if (cur && cur.hidden) { filterCat = ''; sel.value = ''; }
+  }
+}
+
+// ── Event listeners ───────────────────────────────────────
+document.getElementById('search').addEventListener('input', e => {
+  query = e.target.value; applyFilters();
+});
+
+document.getElementById('tabs').addEventListener('click', e => {
+  const btn = e.target.closest('.tab'); if (!btn) return;
+  filterPlatform = btn.dataset.p;
+  document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  syncCatDropdown(); applyFilters();
+});
+
+document.getElementById('cat-select').addEventListener('change', e => {
+  filterCat = e.target.value; applyFilters();
+});
+
+document.getElementById('modes').addEventListener('click', e => {
+  const btn = e.target.closest('.modeBtn'); if (!btn) return;
+  copyMode = btn.dataset.m;
+  document.querySelectorAll('.modeBtn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById('mode-lbl').textContent = MODE_LABELS[copyMode];
+});
+
+document.getElementById('root').addEventListener('click', e => {
+  const card = e.target.closest('.card');
+  if (card && !card.classList.contains('is-copying')) doCopy(card);
+});
+
+// Broken image fallback
+document.querySelectorAll('.img-wrap img').forEach(img => {
+  img.onerror = function () {
+    this.parentElement.innerHTML = '<div class="img-broken">✕</div>';
+  };
+});
+</script>
+</body>
+</html>
