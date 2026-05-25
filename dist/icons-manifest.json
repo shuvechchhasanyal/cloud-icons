@@ -9773,218 +9773,2090 @@
   ],
   "gcp": [
     {
+      "file": "advanced_agent_modeling.svg",
+      "path": "icons/gcp/Category_Icons/advanced_agent_modeling/advanced_agent_modeling.svg",
+      "label": "Advanced Agent Modeling",
+      "category": "AI & Machine Learning",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "agent_assist.svg",
+      "path": "icons/gcp/Category_Icons/agent_assist/agent_assist.svg",
+      "label": "Agent Assist",
+      "category": "AI & Machine Learning",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
       "file": "Agents-512-color.svg",
-      "path": "icons/gcp/Category Icons/Agents/SVG/Agents-512-color.svg",
+      "path": "icons/gcp/Category_Icons/Agents/SVG/Agents-512-color.svg",
       "label": "Agents",
-      "category": "Agents",
+      "category": "AI & Machine Learning",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "ai_hub.svg",
+      "path": "icons/gcp/Category_Icons/ai_hub/ai_hub.svg",
+      "label": "Ai Hub",
+      "category": "AI & Machine Learning",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "ai_platform.svg",
+      "path": "icons/gcp/Category_Icons/ai_platform/ai_platform.svg",
+      "label": "Ai Platform",
+      "category": "AI & Machine Learning",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "ai_platform_unified.svg",
+      "path": "icons/gcp/Category_Icons/ai_platform_unified/ai_platform_unified.svg",
+      "label": "Ai Platform Unified",
+      "category": "AI & Machine Learning",
       "ext": "svg",
       "platform": "gcp"
     },
     {
       "file": "AIMachineLearning-512-color.svg",
-      "path": "icons/gcp/Category Icons/AI _ Machine Learning/SVG/AIMachineLearning-512-color.svg",
+      "path": "icons/gcp/Category_Icons/AI _ Machine Learning/SVG/AIMachineLearning-512-color.svg",
       "label": "AIMachineLearning",
-      "category": "AI   Machine Learning",
+      "category": "AI & Machine Learning",
       "ext": "svg",
       "platform": "gcp"
     },
     {
-      "file": "BusinessIntelligence-512-color.svg",
-      "path": "icons/gcp/Category Icons/Business Intelligence/SVG/BusinessIntelligence-512-color.svg",
-      "label": "BusinessIntelligence",
-      "category": "Business Intelligence",
+      "file": "automl.svg",
+      "path": "icons/gcp/Category_Icons/automl/automl.svg",
+      "label": "Automl",
+      "category": "AI & Machine Learning",
       "ext": "svg",
       "platform": "gcp"
     },
     {
-      "file": "Collaboration-512-color.svg",
-      "path": "icons/gcp/Category Icons/Collaboration/SVG/Collaboration-512-color.svg",
-      "label": "Collaboration",
-      "category": "Collaboration",
+      "file": "automl_natural_language.svg",
+      "path": "icons/gcp/Category_Icons/automl_natural_language/automl_natural_language.svg",
+      "label": "Automl Natural Language",
+      "category": "AI & Machine Learning",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "automl_tables.svg",
+      "path": "icons/gcp/Category_Icons/automl_tables/automl_tables.svg",
+      "label": "Automl Tables",
+      "category": "AI & Machine Learning",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "automl_translation.svg",
+      "path": "icons/gcp/Category_Icons/automl_translation/automl_translation.svg",
+      "label": "Automl Translation",
+      "category": "AI & Machine Learning",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "automl_video_intelligence.svg",
+      "path": "icons/gcp/Category_Icons/automl_video_intelligence/automl_video_intelligence.svg",
+      "label": "Automl Video Intelligence",
+      "category": "AI & Machine Learning",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "automl_vision.svg",
+      "path": "icons/gcp/Category_Icons/automl_vision/automl_vision.svg",
+      "label": "Automl Vision",
+      "category": "AI & Machine Learning",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_inference_api.svg",
+      "path": "icons/gcp/Category_Icons/cloud_inference_api/cloud_inference_api.svg",
+      "label": "Cloud Inference Api",
+      "category": "AI & Machine Learning",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_natural_language_api.svg",
+      "path": "icons/gcp/Category_Icons/cloud_natural_language_api/cloud_natural_language_api.svg",
+      "label": "Cloud Natural Language Api",
+      "category": "AI & Machine Learning",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_translation_api.svg",
+      "path": "icons/gcp/Category_Icons/cloud_translation_api/cloud_translation_api.svg",
+      "label": "Cloud Translation Api",
+      "category": "AI & Machine Learning",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_vision_api.svg",
+      "path": "icons/gcp/Category_Icons/cloud_vision_api/cloud_vision_api.svg",
+      "label": "Cloud Vision Api",
+      "category": "AI & Machine Learning",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "contact_center_ai.svg",
+      "path": "icons/gcp/Category_Icons/contact_center_ai/contact_center_ai.svg",
+      "label": "Contact Center Ai",
+      "category": "AI & Machine Learning",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "dialogflow.svg",
+      "path": "icons/gcp/Category_Icons/dialogflow/dialogflow.svg",
+      "label": "Dialogflow",
+      "category": "AI & Machine Learning",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "dialogflow_cx.svg",
+      "path": "icons/gcp/Category_Icons/dialogflow_cx/dialogflow_cx.svg",
+      "label": "Dialogflow Cx",
+      "category": "AI & Machine Learning",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "dialogflow_insights.svg",
+      "path": "icons/gcp/Category_Icons/dialogflow_insights/dialogflow_insights.svg",
+      "label": "Dialogflow Insights",
+      "category": "AI & Machine Learning",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "document_ai.svg",
+      "path": "icons/gcp/Category_Icons/document_ai/document_ai.svg",
+      "label": "Document Ai",
+      "category": "AI & Machine Learning",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "genomics.svg",
+      "path": "icons/gcp/Category_Icons/genomics/genomics.svg",
+      "label": "Genomics",
+      "category": "AI & Machine Learning",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "healthcare_nlp_api.svg",
+      "path": "icons/gcp/Category_Icons/healthcare_nlp_api/healthcare_nlp_api.svg",
+      "label": "Healthcare Nlp Api",
+      "category": "AI & Machine Learning",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "recommendations_ai.svg",
+      "path": "icons/gcp/Category_Icons/recommendations_ai/recommendations_ai.svg",
+      "label": "Recommendations Ai",
+      "category": "AI & Machine Learning",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "retail_api.svg",
+      "path": "icons/gcp/Category_Icons/retail_api/retail_api.svg",
+      "label": "Retail Api",
+      "category": "AI & Machine Learning",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "speech-to-text.svg",
+      "path": "icons/gcp/Category_Icons/speech-to-text/speech-to-text.svg",
+      "label": "Speech To Text",
+      "category": "AI & Machine Learning",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "tensorflow_enterprise.svg",
+      "path": "icons/gcp/Category_Icons/tensorflow_enterprise/tensorflow_enterprise.svg",
+      "label": "Tensorflow Enterprise",
+      "category": "AI & Machine Learning",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "text-to-speech.svg",
+      "path": "icons/gcp/Category_Icons/text-to-speech/text-to-speech.svg",
+      "label": "Text To Speech",
+      "category": "AI & Machine Learning",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "vertexai.svg",
+      "path": "icons/gcp/Category_Icons/vertexai/vertexai.svg",
+      "label": "Vertexai",
+      "category": "AI & Machine Learning",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "VertexAI-512-color.svg",
+      "path": "icons/gcp/Category_Icons/Vertex AI/SVG/VertexAI-512-color.svg",
+      "label": "VertexAI",
+      "category": "AI & Machine Learning",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "video_intelligence_api.svg",
+      "path": "icons/gcp/Category_Icons/video_intelligence_api/video_intelligence_api.svg",
+      "label": "Video Intelligence Api",
+      "category": "AI & Machine Learning",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "visual_inspection.svg",
+      "path": "icons/gcp/Category_Icons/visual_inspection/visual_inspection.svg",
+      "label": "Visual Inspection",
+      "category": "AI & Machine Learning",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "AIHypercomputer-512-color.svg",
+      "path": "icons/gcp/Category_Icons/AI Hypercomputer/SVG/AIHypercomputer-512-color.svg",
+      "label": "AIHypercomputer",
+      "category": "Compute, Containers & Serverless",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "Anthos-512-color.svg",
+      "path": "icons/gcp/Category_Icons/Anthos/SVG/Anthos-512-color.svg",
+      "label": "Anthos",
+      "category": "Compute, Containers & Serverless",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "anthos_config_management.svg",
+      "path": "icons/gcp/Category_Icons/anthos_config_management/anthos_config_management.svg",
+      "label": "Anthos Config Management",
+      "category": "Compute, Containers & Serverless",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "anthos_service_mesh.svg",
+      "path": "icons/gcp/Category_Icons/anthos_service_mesh/anthos_service_mesh.svg",
+      "label": "Anthos Mesh",
+      "category": "Compute, Containers & Serverless",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "app_engine.svg",
+      "path": "icons/gcp/Category_Icons/app_engine/app_engine.svg",
+      "label": "App Engine",
+      "category": "Compute, Containers & Serverless",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "bare_metal_solutions.svg",
+      "path": "icons/gcp/Category_Icons/bare_metal_solutions/bare_metal_solutions.svg",
+      "label": "Bare Metal Solutions",
+      "category": "Compute, Containers & Serverless",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "batch.svg",
+      "path": "icons/gcp/Category_Icons/batch/batch.svg",
+      "label": "Batch",
+      "category": "Compute, Containers & Serverless",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_functions.svg",
+      "path": "icons/gcp/Category_Icons/cloud_functions/cloud_functions.svg",
+      "label": "Cloud Functions",
+      "category": "Compute, Containers & Serverless",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_gpu.svg",
+      "path": "icons/gcp/Category_Icons/cloud_gpu/cloud_gpu.svg",
+      "label": "Cloud Gpu",
+      "category": "Compute, Containers & Serverless",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_run.svg",
+      "path": "icons/gcp/Category_Icons/cloud_run/cloud_run.svg",
+      "label": "Cloud Run",
+      "category": "Compute, Containers & Serverless",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_run_for_anthos.svg",
+      "path": "icons/gcp/Category_Icons/cloud_run_for_anthos/cloud_run_for_anthos.svg",
+      "label": "Cloud Run For Anthos",
+      "category": "Compute, Containers & Serverless",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_tpu.svg",
+      "path": "icons/gcp/Category_Icons/cloud_tpu/cloud_tpu.svg",
+      "label": "Cloud Tpu",
+      "category": "Compute, Containers & Serverless",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "CloudRun-512-color-rgb.svg",
+      "path": "icons/gcp/Category_Icons/Cloud Run/SVG/CloudRun-512-color-rgb.svg",
+      "label": "CloudRun 512 color rgb",
+      "category": "Compute, Containers & Serverless",
       "ext": "svg",
       "platform": "gcp"
     },
     {
       "file": "Compute-512-color.svg",
-      "path": "icons/gcp/Category Icons/Compute/SVG/Compute-512-color.svg",
+      "path": "icons/gcp/Category_Icons/Compute/SVG/Compute-512-color.svg",
       "label": "Compute",
-      "category": "Compute",
+      "category": "Compute, Containers & Serverless",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "compute_engine.svg",
+      "path": "icons/gcp/Category_Icons/compute_engine/compute_engine.svg",
+      "label": "Compute Engine",
+      "category": "Compute, Containers & Serverless",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "ComputeEngine-512-color.png",
+      "path": "icons/gcp/Category_Icons/Compute Engine/PNG/ComputeEngine-512-color.png",
+      "label": "ComputeEngine",
+      "category": "Compute, Containers & Serverless",
+      "ext": "png",
+      "platform": "gcp"
+    },
+    {
+      "file": "ComputeEngine-512-color-rgb.svg",
+      "path": "icons/gcp/Category_Icons/Compute Engine/SVG/ComputeEngine-512-color-rgb.svg",
+      "label": "ComputeEngine 512 color rgb",
+      "category": "Compute, Containers & Serverless",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "container_optimized_os.svg",
+      "path": "icons/gcp/Category_Icons/container_optimized_os/container_optimized_os.svg",
+      "label": "Container Optimized Os",
+      "category": "Compute, Containers & Serverless",
       "ext": "svg",
       "platform": "gcp"
     },
     {
       "file": "Containers-512-color.svg",
-      "path": "icons/gcp/Category Icons/Containers/SVG/Containers-512-color.svg",
+      "path": "icons/gcp/Category_Icons/Containers/SVG/Containers-512-color.svg",
       "label": "Containers",
-      "category": "Containers",
+      "category": "Compute, Containers & Serverless",
       "ext": "svg",
       "platform": "gcp"
     },
     {
-      "file": "DataAnalytics-512-color.svg",
-      "path": "icons/gcp/Category Icons/Data Analytics/SVG/DataAnalytics-512-color.svg",
-      "label": "DataAnalytics",
-      "category": "Data Analytics",
+      "file": "DistributedCloud-512-color.svg",
+      "path": "icons/gcp/Category_Icons/Distributed Cloud/SVG/DistributedCloud-512-color.svg",
+      "label": "DistributedCloud",
+      "category": "Compute, Containers & Serverless",
       "ext": "svg",
       "platform": "gcp"
     },
     {
-      "file": "Databases-512-color.svg",
-      "path": "icons/gcp/Category Icons/Databases/SVG/Databases-512-color.svg",
-      "label": "Databases",
-      "category": "Databases",
+      "file": "game_servers.svg",
+      "path": "icons/gcp/Category_Icons/game_servers/game_servers.svg",
+      "label": "Game Servers",
+      "category": "Compute, Containers & Serverless",
       "ext": "svg",
       "platform": "gcp"
     },
     {
-      "file": "Developer_Tools-512-color.svg",
-      "path": "icons/gcp/Category Icons/Developer Tools/SVG/Developer_Tools-512-color.svg",
-      "label": "Developer Tools",
-      "category": "Developer Tools",
+      "file": "GKE-512-color.svg",
+      "path": "icons/gcp/Category_Icons/GKE/SVG/GKE-512-color.svg",
+      "label": "Gke",
+      "category": "Compute, Containers & Serverless",
       "ext": "svg",
       "platform": "gcp"
     },
     {
-      "file": "DevOps-512-color.svg",
-      "path": "icons/gcp/Category Icons/DevOps/SVG/DevOps-512-color.svg",
-      "label": "DevOps",
-      "category": "DevOps",
+      "file": "gke_on-prem.svg",
+      "path": "icons/gcp/Category_Icons/gke_on-prem/gke_on-prem.svg",
+      "label": "Gke On Prem",
+      "category": "Compute, Containers & Serverless",
       "ext": "svg",
       "platform": "gcp"
     },
     {
-      "file": "HybridMulticloud-512-color.svg",
-      "path": "icons/gcp/Category Icons/Hybrid & Multicloud/SVG/HybridMulticloud-512-color.svg",
-      "label": "HybridMulticloud",
-      "category": "Hybrid & Multicloud",
+      "file": "google_kubernetes_engine.svg",
+      "path": "icons/gcp/Category_Icons/google_kubernetes_engine/google_kubernetes_engine.svg",
+      "label": "Google Kubernetes Engine",
+      "category": "Compute, Containers & Serverless",
       "ext": "svg",
       "platform": "gcp"
     },
     {
-      "file": "IntegrationServices-512-color.svg",
-      "path": "icons/gcp/Category Icons/Integration Services/SVG/IntegrationServices-512-color.svg",
-      "label": "IntegrationServices",
-      "category": "Integration Services",
+      "file": "Hyperdisk-512-color.svg",
+      "path": "icons/gcp/Category_Icons/Hyperdisk/SVG/Hyperdisk-512-color.svg",
+      "label": "Hyperdisk",
+      "category": "Compute, Containers & Serverless",
       "ext": "svg",
       "platform": "gcp"
     },
     {
-      "file": "ManagementTools-512-color.svg",
-      "path": "icons/gcp/Category Icons/Management Tools/SVG/ManagementTools-512-color.svg",
-      "label": "ManagementTools",
-      "category": "Management Tools",
+      "file": "kuberun.svg",
+      "path": "icons/gcp/Category_Icons/kuberun/kuberun.svg",
+      "label": "Kuberun",
+      "category": "Compute, Containers & Serverless",
       "ext": "svg",
       "platform": "gcp"
     },
     {
-      "file": "MapsGeospatial-512-color.svg",
-      "path": "icons/gcp/Category Icons/Maps & Geospatial/SVG/MapsGeospatial-512-color.svg",
-      "label": "MapsGeospatial",
-      "category": "Maps & Geospatial",
+      "file": "local_ssd.svg",
+      "path": "icons/gcp/Category_Icons/local_ssd/local_ssd.svg",
+      "label": "Local Ssd",
+      "category": "Compute, Containers & Serverless",
       "ext": "svg",
       "platform": "gcp"
     },
     {
-      "file": "Marketplace-512-color.svg",
-      "path": "icons/gcp/Category Icons/Marketplace/SVG/Marketplace-512-color.svg",
-      "label": "Marketplace",
-      "category": "Marketplace",
+      "file": "migrate_for_anthos.svg",
+      "path": "icons/gcp/Category_Icons/migrate_for_anthos/migrate_for_anthos.svg",
+      "label": "Migrate For Anthos",
+      "category": "Compute, Containers & Serverless",
       "ext": "svg",
       "platform": "gcp"
     },
     {
-      "file": "MediaServices-512-color.svg",
-      "path": "icons/gcp/Category Icons/Media Services/SVG/MediaServices-512-color.svg",
-      "label": "MediaServices",
-      "category": "Media Services",
+      "file": "migrate_for_compute_engine.svg",
+      "path": "icons/gcp/Category_Icons/migrate_for_compute_engine/migrate_for_compute_engine.svg",
+      "label": "Migrate For Compute Engine",
+      "category": "Compute, Containers & Serverless",
       "ext": "svg",
       "platform": "gcp"
     },
     {
-      "file": "Migration-512-color.svg",
-      "path": "icons/gcp/Category Icons/Migration/SVG/Migration-512-color.svg",
-      "label": "Migration",
-      "category": "Migration",
+      "file": "persistent_disk.svg",
+      "path": "icons/gcp/Category_Icons/persistent_disk/persistent_disk.svg",
+      "label": "Persistent Disk",
+      "category": "Compute, Containers & Serverless",
       "ext": "svg",
       "platform": "gcp"
     },
     {
-      "file": "MixedReality-512-color.svg",
-      "path": "icons/gcp/Category Icons/Mixed Reality/SVG/MixedReality-512-color.svg",
-      "label": "MixedReality",
-      "category": "Mixed Reality",
-      "ext": "svg",
-      "platform": "gcp"
-    },
-    {
-      "file": "Networking-512-color.png",
-      "path": "icons/gcp/Category Icons/Networking/PNG/Networking-512-color.png",
-      "label": "Networking",
-      "category": "Networking",
-      "ext": "png",
-      "platform": "gcp"
-    },
-    {
-      "file": "Networking-512-color-rgb.svg",
-      "path": "icons/gcp/Category Icons/Networking/SVG/Networking-512-color-rgb.svg",
-      "label": "Networking 512 color rgb",
-      "category": "Networking",
-      "ext": "svg",
-      "platform": "gcp"
-    },
-    {
-      "file": "Observability-512-color.svg",
-      "path": "icons/gcp/Category Icons/Observability/SVG/Observability-512-color.svg",
-      "label": "Observability",
-      "category": "Observability",
-      "ext": "svg",
-      "platform": "gcp"
-    },
-    {
-      "file": "Operations-512-color.svg",
-      "path": "icons/gcp/Category Icons/Operations/SVG/Operations-512-color.svg",
-      "label": "Operations",
-      "category": "Operations",
-      "ext": "svg",
-      "platform": "gcp"
-    },
-    {
-      "file": "SecurityIdentity-512-color.svg",
-      "path": "icons/gcp/Category Icons/Security Identity/SVG/SecurityIdentity-512-color.svg",
-      "label": "SecurityIdentity",
-      "category": "Security Identity",
+      "file": "quantum_engine.svg",
+      "path": "icons/gcp/Category_Icons/quantum_engine/quantum_engine.svg",
+      "label": "Quantum Engine",
+      "category": "Compute, Containers & Serverless",
       "ext": "svg",
       "platform": "gcp"
     },
     {
       "file": "ServerlessComputing-512-color.svg",
-      "path": "icons/gcp/Category Icons/Serverless Computing/SVG/ServerlessComputing-512-color.svg",
+      "path": "icons/gcp/Category_Icons/Serverless Computing/SVG/ServerlessComputing-512-color.svg",
       "label": "ServerlessComputing",
-      "category": "Serverless Computing",
+      "category": "Compute, Containers & Serverless",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "vmware_engine.svg",
+      "path": "icons/gcp/Category_Icons/vmware_engine/vmware_engine.svg",
+      "label": "Vmware Engine",
+      "category": "Compute, Containers & Serverless",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "AlloyDB-512-color.svg",
+      "path": "icons/gcp/Category_Icons/AlloyDB/SVG/AlloyDB-512-color.svg",
+      "label": "AlloyDB",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "analytics_hub.svg",
+      "path": "icons/gcp/Category_Icons/analytics_hub/analytics_hub.svg",
+      "label": "Analytics Hub",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "BigQuery-512-color.svg",
+      "path": "icons/gcp/Category_Icons/BigQuery/SVG/BigQuery-512-color.svg",
+      "label": "BigQuery",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "bigtable.svg",
+      "path": "icons/gcp/Category_Icons/bigtable/bigtable.svg",
+      "label": "Bigtable",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "BusinessIntelligence-512-color.svg",
+      "path": "icons/gcp/Category_Icons/Business Intelligence/SVG/BusinessIntelligence-512-color.svg",
+      "label": "BusinessIntelligence",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_composer.svg",
+      "path": "icons/gcp/Category_Icons/cloud_composer/cloud_composer.svg",
+      "label": "Cloud Composer",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_data_fusion.svg",
+      "path": "icons/gcp/Category_Icons/cloud_data_fusion/cloud_data_fusion.svg",
+      "label": "Cloud Data Fusion",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_healthcare_api.svg",
+      "path": "icons/gcp/Category_Icons/cloud_healthcare_api/cloud_healthcare_api.svg",
+      "label": "Cloud Healthcare Api",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_healthcare_marketplace.svg",
+      "path": "icons/gcp/Category_Icons/cloud_healthcare_marketplace/cloud_healthcare_marketplace.svg",
+      "label": "Cloud Healthcare Marketplace",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_media_edge.svg",
+      "path": "icons/gcp/Category_Icons/cloud_media_edge/cloud_media_edge.svg",
+      "label": "Cloud Media Edge",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_spanner.svg",
+      "path": "icons/gcp/Category_Icons/cloud_spanner/cloud_spanner.svg",
+      "label": "Cloud Spanner",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_sql.svg",
+      "path": "icons/gcp/Category_Icons/cloud_sql/cloud_sql.svg",
+      "label": "Cloud Sql",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_storage.svg",
+      "path": "icons/gcp/Category_Icons/cloud_storage/cloud_storage.svg",
+      "label": "Cloud Storage",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "Cloud_Storage-512-color.svg",
+      "path": "icons/gcp/Category_Icons/Cloud Storage/SVG/Cloud_Storage-512-color.svg",
+      "label": "Cloud Storage",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "CloudSpanner-512-color.svg",
+      "path": "icons/gcp/Category_Icons/Cloud Spanner/SVG/CloudSpanner-512-color.svg",
+      "label": "CloudSpanner",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "CloudSQL-512-color.svg",
+      "path": "icons/gcp/Category_Icons/Cloud SQL/SVG/CloudSQL-512-color.svg",
+      "label": "CloudSQL",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "data_catalog.svg",
+      "path": "icons/gcp/Category_Icons/data_catalog/data_catalog.svg",
+      "label": "Data Catalog",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "data_labeling.svg",
+      "path": "icons/gcp/Category_Icons/data_labeling/data_labeling.svg",
+      "label": "Data Labeling",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "data_layers.svg",
+      "path": "icons/gcp/Category_Icons/data_layers/data_layers.svg",
+      "label": "Data Layers",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "data_qna.svg",
+      "path": "icons/gcp/Category_Icons/data_qna/data_qna.svg",
+      "label": "Data Qna",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "data_studio.svg",
+      "path": "icons/gcp/Category_Icons/data_studio/data_studio.svg",
+      "label": "Data Studio",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "data_transfer.svg",
+      "path": "icons/gcp/Category_Icons/data_transfer/data_transfer.svg",
+      "label": "Data Transfer",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "DataAnalytics-512-color.svg",
+      "path": "icons/gcp/Category_Icons/Data Analytics/SVG/DataAnalytics-512-color.svg",
+      "label": "DataAnalytics",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "database_migration_service.svg",
+      "path": "icons/gcp/Category_Icons/database_migration_service/database_migration_service.svg",
+      "label": "Database Migration",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "Databases-512-color.svg",
+      "path": "icons/gcp/Category_Icons/Databases/SVG/Databases-512-color.svg",
+      "label": "Databases",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "dataflow.svg",
+      "path": "icons/gcp/Category_Icons/dataflow/dataflow.svg",
+      "label": "Dataflow",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "datalab.svg",
+      "path": "icons/gcp/Category_Icons/datalab/datalab.svg",
+      "label": "Datalab",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "dataplex.svg",
+      "path": "icons/gcp/Category_Icons/dataplex/dataplex.svg",
+      "label": "Dataplex",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "datapol.svg",
+      "path": "icons/gcp/Category_Icons/datapol/datapol.svg",
+      "label": "Datapol",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "dataprep.svg",
+      "path": "icons/gcp/Category_Icons/dataprep/dataprep.svg",
+      "label": "Dataprep",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "dataproc.svg",
+      "path": "icons/gcp/Category_Icons/dataproc/dataproc.svg",
+      "label": "Dataproc",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "dataproc_metastore.svg",
+      "path": "icons/gcp/Category_Icons/dataproc_metastore/dataproc_metastore.svg",
+      "label": "Dataproc Metastore",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "datashare.svg",
+      "path": "icons/gcp/Category_Icons/datashare/datashare.svg",
+      "label": "Datashare",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "datastore.svg",
+      "path": "icons/gcp/Category_Icons/datastore/datastore.svg",
+      "label": "Datastore",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "datastream.svg",
+      "path": "icons/gcp/Category_Icons/datastream/datastream.svg",
+      "label": "Datastream",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "filestore.svg",
+      "path": "icons/gcp/Category_Icons/filestore/filestore.svg",
+      "label": "Filestore",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "firestore.svg",
+      "path": "icons/gcp/Category_Icons/firestore/firestore.svg",
+      "label": "Firestore",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "IntegrationServices-512-color.svg",
+      "path": "icons/gcp/Category_Icons/Integration Services/SVG/IntegrationServices-512-color.svg",
+      "label": "IntegrationServices",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "Looker-512-color.svg",
+      "path": "icons/gcp/Category_Icons/Looker/SVG/Looker-512-color.svg",
+      "label": "Looker",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "MapsGeospatial-512-color.svg",
+      "path": "icons/gcp/Category_Icons/Maps & Geospatial/SVG/MapsGeospatial-512-color.svg",
+      "label": "MapsGeospatial",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "media_translation_api.svg",
+      "path": "icons/gcp/Category_Icons/media_translation_api/media_translation_api.svg",
+      "label": "Media Translation Api",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "memorystore.svg",
+      "path": "icons/gcp/Category_Icons/memorystore/memorystore.svg",
+      "label": "Memorystore",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "pubsub.svg",
+      "path": "icons/gcp/Category_Icons/pubsub/pubsub.svg",
+      "label": "Pubsub",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "real-world_insights.svg",
+      "path": "icons/gcp/Category_Icons/real-world_insights/real-world_insights.svg",
+      "label": "Real World Insights",
+      "category": "Data, Analytics & Databases",
       "ext": "svg",
       "platform": "gcp"
     },
     {
       "file": "Storage-512-color.svg",
-      "path": "icons/gcp/Category Icons/Storage/SVG/Storage-512-color.svg",
+      "path": "icons/gcp/Category_Icons/Storage/SVG/Storage-512-color.svg",
       "label": "Storage",
-      "category": "Storage",
+      "category": "Data, Analytics & Databases",
       "ext": "svg",
       "platform": "gcp"
     },
     {
-      "file": "WebMobile-512-color.svg",
-      "path": "icons/gcp/Category Icons/Web & Mobile/SVG/WebMobile-512-color.svg",
-      "label": "WebMobile",
-      "category": "Web & Mobile",
+      "file": "stream_suite.svg",
+      "path": "icons/gcp/Category_Icons/stream_suite/stream_suite.svg",
+      "label": "Stream Suite",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "transfer.svg",
+      "path": "icons/gcp/Category_Icons/transfer/transfer.svg",
+      "label": "Transfer",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "transfer_appliance.svg",
+      "path": "icons/gcp/Category_Icons/transfer_appliance/transfer_appliance.svg",
+      "label": "Transfer Appliance",
+      "category": "Data, Analytics & Databases",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "administration.svg",
+      "path": "icons/gcp/Category_Icons/administration/administration.svg",
+      "label": "Administration",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "advanced_solutions_lab.svg",
+      "path": "icons/gcp/Category_Icons/advanced_solutions_lab/advanced_solutions_lab.svg",
+      "label": "Advanced Solutions Lab",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "artifact_registry.svg",
+      "path": "icons/gcp/Category_Icons/artifact_registry/artifact_registry.svg",
+      "label": "Artifact Registry",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "asset_inventory.svg",
+      "path": "icons/gcp/Category_Icons/asset_inventory/asset_inventory.svg",
+      "label": "Asset Inventory",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "billing.svg",
+      "path": "icons/gcp/Category_Icons/billing/billing.svg",
+      "label": "Billing",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "catalog.svg",
+      "path": "icons/gcp/Category_Icons/catalog/catalog.svg",
+      "label": "Catalog",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_asset_inventory.svg",
+      "path": "icons/gcp/Category_Icons/cloud_asset_inventory/cloud_asset_inventory.svg",
+      "label": "Cloud Asset Inventory",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_audit_logs.svg",
+      "path": "icons/gcp/Category_Icons/cloud_audit_logs/cloud_audit_logs.svg",
+      "label": "Cloud Audit Logs",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_build.svg",
+      "path": "icons/gcp/Category_Icons/cloud_build/cloud_build.svg",
+      "label": "Cloud Build",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_code.svg",
+      "path": "icons/gcp/Category_Icons/cloud_code/cloud_code.svg",
+      "label": "Cloud Code",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_deploy.svg",
+      "path": "icons/gcp/Category_Icons/cloud_deploy/cloud_deploy.svg",
+      "label": "Cloud Deploy",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_deployment_manager.svg",
+      "path": "icons/gcp/Category_Icons/cloud_deployment_manager/cloud_deployment_manager.svg",
+      "label": "Cloud Deployment Manager",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_logging.svg",
+      "path": "icons/gcp/Category_Icons/cloud_logging/cloud_logging.svg",
+      "label": "Cloud Logging",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_monitoring.svg",
+      "path": "icons/gcp/Category_Icons/cloud_monitoring/cloud_monitoring.svg",
+      "label": "Cloud Monitoring",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_ops.svg",
+      "path": "icons/gcp/Category_Icons/cloud_ops/cloud_ops.svg",
+      "label": "Cloud Ops",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_optimization_ai.svg",
+      "path": "icons/gcp/Category_Icons/cloud_optimization_ai/cloud_optimization_ai.svg",
+      "label": "Cloud Optimization Ai",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_scheduler.svg",
+      "path": "icons/gcp/Category_Icons/cloud_scheduler/cloud_scheduler.svg",
+      "label": "Cloud Scheduler",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_shell.svg",
+      "path": "icons/gcp/Category_Icons/cloud_shell/cloud_shell.svg",
+      "label": "Cloud Shell",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_tasks.svg",
+      "path": "icons/gcp/Category_Icons/cloud_tasks/cloud_tasks.svg",
+      "label": "Cloud Tasks",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_test_lab.svg",
+      "path": "icons/gcp/Category_Icons/cloud_test_lab/cloud_test_lab.svg",
+      "label": "Cloud Test Lab",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "Collaboration-512-color.svg",
+      "path": "icons/gcp/Category_Icons/Collaboration/SVG/Collaboration-512-color.svg",
+      "label": "Collaboration",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "configuration_management.svg",
+      "path": "icons/gcp/Category_Icons/configuration_management/configuration_management.svg",
+      "label": "Configuration Management",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "connectors.svg",
+      "path": "icons/gcp/Category_Icons/connectors/connectors.svg",
+      "label": "Connectors",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "debugger.svg",
+      "path": "icons/gcp/Category_Icons/debugger/debugger.svg",
+      "label": "Debugger",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "developer_portal.svg",
+      "path": "icons/gcp/Category_Icons/developer_portal/developer_portal.svg",
+      "label": "Developer Portal",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "Developer_Tools-512-color.svg",
+      "path": "icons/gcp/Category_Icons/Developer Tools/SVG/Developer_Tools-512-color.svg",
+      "label": "Developer Tools",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "DevOps-512-color.svg",
+      "path": "icons/gcp/Category_Icons/DevOps/SVG/DevOps-512-color.svg",
+      "label": "DevOps",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "early_access_center.svg",
+      "path": "icons/gcp/Category_Icons/early_access_center/early_access_center.svg",
+      "label": "Early Access Center",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "error_reporting.svg",
+      "path": "icons/gcp/Category_Icons/error_reporting/error_reporting.svg",
+      "label": "Error Reporting",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "eventarc.svg",
+      "path": "icons/gcp/Category_Icons/eventarc/eventarc.svg",
+      "label": "Eventarc",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "financial_services_marketplace.svg",
+      "path": "icons/gcp/Category_Icons/financial_services_marketplace/financial_services_marketplace.svg",
+      "label": "Financial Services Marketplace",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "fleet_engine.svg",
+      "path": "icons/gcp/Category_Icons/fleet_engine/fleet_engine.svg",
+      "label": "Fleet Engine",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "free_trial.svg",
+      "path": "icons/gcp/Category_Icons/free_trial/free_trial.svg",
+      "label": "Free Trial",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "gce_systems_management.svg",
+      "path": "icons/gcp/Category_Icons/gce_systems_management/gce_systems_management.svg",
+      "label": "Gce Systems Management",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "google_cloud_marketplace.svg",
+      "path": "icons/gcp/Category_Icons/google_cloud_marketplace/google_cloud_marketplace.svg",
+      "label": "Google Cloud Marketplace",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "google_maps_platform.svg",
+      "path": "icons/gcp/Category_Icons/google_maps_platform/google_maps_platform.svg",
+      "label": "Google Maps Platform",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "home.svg",
+      "path": "icons/gcp/Category_Icons/home/home.svg",
+      "label": "Home",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "HybridMulticloud-512-color.svg",
+      "path": "icons/gcp/Category_Icons/Hybrid & Multicloud/SVG/HybridMulticloud-512-color.svg",
+      "label": "HybridMulticloud",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "iot_core.svg",
+      "path": "icons/gcp/Category_Icons/iot_core/iot_core.svg",
+      "label": "Iot Core",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "iot_edge.svg",
+      "path": "icons/gcp/Category_Icons/iot_edge/iot_edge.svg",
+      "label": "Iot Edge",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "launcher.svg",
+      "path": "icons/gcp/Category_Icons/launcher/launcher.svg",
+      "label": "Launcher",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "ManagementTools-512-color.svg",
+      "path": "icons/gcp/Category_Icons/Management Tools/SVG/ManagementTools-512-color.svg",
+      "label": "ManagementTools",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "Mandiant-512-color.svg",
+      "path": "icons/gcp/Category_Icons/Mandiant/SVG/Mandiant-512-color.svg",
+      "label": "Mandiant",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "Marketplace-512-color.svg",
+      "path": "icons/gcp/Category_Icons/Marketplace/SVG/Marketplace-512-color.svg",
+      "label": "Marketplace",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "MediaServices-512-color.svg",
+      "path": "icons/gcp/Category_Icons/Media Services/SVG/MediaServices-512-color.svg",
+      "label": "MediaServices",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "Migration-512-color.svg",
+      "path": "icons/gcp/Category_Icons/Migration/SVG/Migration-512-color.svg",
+      "label": "Migration",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "MixedReality-512-color.svg",
+      "path": "icons/gcp/Category_Icons/Mixed Reality/SVG/MixedReality-512-color.svg",
+      "label": "MixedReality",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "my_cloud.svg",
+      "path": "icons/gcp/Category_Icons/my_cloud/my_cloud.svg",
+      "label": "My Cloud",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "Observability-512-color.svg",
+      "path": "icons/gcp/Category_Icons/Observability/SVG/Observability-512-color.svg",
+      "label": "Observability",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "onboarding.svg",
+      "path": "icons/gcp/Category_Icons/onboarding/onboarding.svg",
+      "label": "Onboarding",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "Operations-512-color.svg",
+      "path": "icons/gcp/Category_Icons/Operations/SVG/Operations-512-color.svg",
+      "label": "Operations",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "os_configuration_management.svg",
+      "path": "icons/gcp/Category_Icons/os_configuration_management/os_configuration_management.svg",
+      "label": "Os Configuration Management",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "os_inventory_management.svg",
+      "path": "icons/gcp/Category_Icons/os_inventory_management/os_inventory_management.svg",
+      "label": "Os Inventory Management",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "os_patch_management.svg",
+      "path": "icons/gcp/Category_Icons/os_patch_management/os_patch_management.svg",
+      "label": "Os Patch Management",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "partner_portal.svg",
+      "path": "icons/gcp/Category_Icons/partner_portal/partner_portal.svg",
+      "label": "Partner Portal",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "performance_dashboard.svg",
+      "path": "icons/gcp/Category_Icons/performance_dashboard/performance_dashboard.svg",
+      "label": "Performance Dashboard",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "producer_portal.svg",
+      "path": "icons/gcp/Category_Icons/producer_portal/producer_portal.svg",
+      "label": "Producer Portal",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "profiler.svg",
+      "path": "icons/gcp/Category_Icons/profiler/profiler.svg",
+      "label": "Profiler",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "project.svg",
+      "path": "icons/gcp/Category_Icons/project/project.svg",
+      "label": "Project",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "quotas.svg",
+      "path": "icons/gcp/Category_Icons/quotas/quotas.svg",
+      "label": "Quotas",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "release_notes.svg",
+      "path": "icons/gcp/Category_Icons/release_notes/release_notes.svg",
+      "label": "Release Notes",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "runtime_config.svg",
+      "path": "icons/gcp/Category_Icons/runtime_config/runtime_config.svg",
+      "label": "Runtime Config",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "stackdriver.svg",
+      "path": "icons/gcp/Category_Icons/stackdriver/stackdriver.svg",
+      "label": "Stackdriver",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "support.svg",
+      "path": "icons/gcp/Category_Icons/support/support.svg",
+      "label": "Support",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "tools_for_powershell.svg",
+      "path": "icons/gcp/Category_Icons/tools_for_powershell/tools_for_powershell.svg",
+      "label": "Tools For Powershell",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "trace.svg",
+      "path": "icons/gcp/Category_Icons/trace/trace.svg",
+      "label": "Trace",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "user_preferences.svg",
+      "path": "icons/gcp/Category_Icons/user_preferences/user_preferences.svg",
+      "label": "User Preferences",
+      "category": "Management, DevOps & Developer Tools",
       "ext": "svg",
       "platform": "gcp"
     },
     {
       "file": "Web3-512-color.svg",
-      "path": "icons/gcp/Category Icons/Web3/SVG/Web3-512-color.svg",
+      "path": "icons/gcp/Category_Icons/Web3/SVG/Web3-512-color.svg",
       "label": "Web3",
-      "category": "Web3",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "WebMobile-512-color.svg",
+      "path": "icons/gcp/Category_Icons/Web & Mobile/SVG/WebMobile-512-color.svg",
+      "label": "WebMobile",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "workflows.svg",
+      "path": "icons/gcp/Category_Icons/workflows/workflows.svg",
+      "label": "Workflows",
+      "category": "Management, DevOps & Developer Tools",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "access_context_manager.svg",
+      "path": "icons/gcp/Category_Icons/access_context_manager/access_context_manager.svg",
+      "label": "Access Context Manager",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "api.svg",
+      "path": "icons/gcp/Category_Icons/api/api.svg",
+      "label": "Api",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "api_analytics.svg",
+      "path": "icons/gcp/Category_Icons/api_analytics/api_analytics.svg",
+      "label": "Api Analytics",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "api_monetization.svg",
+      "path": "icons/gcp/Category_Icons/api_monetization/api_monetization.svg",
+      "label": "Api Monetization",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "Apigee-512-color.png",
+      "path": "icons/gcp/Category_Icons/Apigee/PNG/Apigee-512-color.png",
+      "label": "Apigee",
+      "category": "Networking & Security",
+      "ext": "png",
+      "platform": "gcp"
+    },
+    {
+      "file": "Apigee-512-color-rgb.svg",
+      "path": "icons/gcp/Category_Icons/Apigee/SVG/Apigee-512-color-rgb.svg",
+      "label": "Apigee 512 color rgb",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "apigee_api_platform.svg",
+      "path": "icons/gcp/Category_Icons/apigee_api_platform/apigee_api_platform.svg",
+      "label": "Apigee Api Platform",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "apigee_sense.svg",
+      "path": "icons/gcp/Category_Icons/apigee_sense/apigee_sense.svg",
+      "label": "Apigee Sense",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "assured_workloads.svg",
+      "path": "icons/gcp/Category_Icons/assured_workloads/assured_workloads.svg",
+      "label": "Assured Workloads",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "beyondcorp.svg",
+      "path": "icons/gcp/Category_Icons/beyondcorp/beyondcorp.svg",
+      "label": "Beyondcorp",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "binary_authorization.svg",
+      "path": "icons/gcp/Category_Icons/binary_authorization/binary_authorization.svg",
+      "label": "Binary Authorization",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "certificate_authority_service.svg",
+      "path": "icons/gcp/Category_Icons/certificate_authority_service/certificate_authority_service.svg",
+      "label": "Certificate Authority",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "certificate_manager.svg",
+      "path": "icons/gcp/Category_Icons/certificate_manager/certificate_manager.svg",
+      "label": "Certificate Manager",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_api_gateway.svg",
+      "path": "icons/gcp/Category_Icons/cloud_api_gateway/cloud_api_gateway.svg",
+      "label": "Cloud Api Gateway",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_apis.svg",
+      "path": "icons/gcp/Category_Icons/cloud_apis/cloud_apis.svg",
+      "label": "Cloud Apis",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_armor.svg",
+      "path": "icons/gcp/Category_Icons/cloud_armor/cloud_armor.svg",
+      "label": "Cloud Armor",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_cdn.svg",
+      "path": "icons/gcp/Category_Icons/cloud_cdn/cloud_cdn.svg",
+      "label": "Cloud Cdn",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_dns.svg",
+      "path": "icons/gcp/Category_Icons/cloud_dns/cloud_dns.svg",
+      "label": "Cloud Dns",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_domains.svg",
+      "path": "icons/gcp/Category_Icons/cloud_domains/cloud_domains.svg",
+      "label": "Cloud Domains",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_ekm.svg",
+      "path": "icons/gcp/Category_Icons/cloud_ekm/cloud_ekm.svg",
+      "label": "Cloud Ekm",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_endpoints.svg",
+      "path": "icons/gcp/Category_Icons/cloud_endpoints/cloud_endpoints.svg",
+      "label": "Cloud Endpoints",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_external_ip_addresses.svg",
+      "path": "icons/gcp/Category_Icons/cloud_external_ip_addresses/cloud_external_ip_addresses.svg",
+      "label": "Cloud External Ip Addresses",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_firewall_rules.svg",
+      "path": "icons/gcp/Category_Icons/cloud_firewall_rules/cloud_firewall_rules.svg",
+      "label": "Cloud Firewall Rules",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_hsm.svg",
+      "path": "icons/gcp/Category_Icons/cloud_hsm/cloud_hsm.svg",
+      "label": "Cloud Hsm",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_ids.svg",
+      "path": "icons/gcp/Category_Icons/cloud_ids/cloud_ids.svg",
+      "label": "Cloud Ids",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_interconnect.svg",
+      "path": "icons/gcp/Category_Icons/cloud_interconnect/cloud_interconnect.svg",
+      "label": "Cloud Interconnect",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_jobs_api.svg",
+      "path": "icons/gcp/Category_Icons/cloud_jobs_api/cloud_jobs_api.svg",
+      "label": "Cloud Jobs Api",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_load_balancing.svg",
+      "path": "icons/gcp/Category_Icons/cloud_load_balancing/cloud_load_balancing.svg",
+      "label": "Cloud Load Balancing",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_nat.svg",
+      "path": "icons/gcp/Category_Icons/cloud_nat/cloud_nat.svg",
+      "label": "Cloud Nat",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_network.svg",
+      "path": "icons/gcp/Category_Icons/cloud_network/cloud_network.svg",
+      "label": "Cloud Network",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_optimization_ai_-_fleet_routing_api.svg",
+      "path": "icons/gcp/Category_Icons/cloud_optimization_ai_-_fleet_routing_api/cloud_optimization_ai_-_fleet_routing_api.svg",
+      "label": "Cloud Optimization Ai Fleet Routing Api",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_router.svg",
+      "path": "icons/gcp/Category_Icons/cloud_router/cloud_router.svg",
+      "label": "Cloud Router",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_routes.svg",
+      "path": "icons/gcp/Category_Icons/cloud_routes/cloud_routes.svg",
+      "label": "Cloud Routes",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_security_scanner.svg",
+      "path": "icons/gcp/Category_Icons/cloud_security_scanner/cloud_security_scanner.svg",
+      "label": "Cloud Security Scanner",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_vpn.svg",
+      "path": "icons/gcp/Category_Icons/cloud_vpn/cloud_vpn.svg",
+      "label": "Cloud Vpn",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "connectivity_test.svg",
+      "path": "icons/gcp/Category_Icons/connectivity_test/connectivity_test.svg",
+      "label": "Connectivity Test",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "data_loss_prevention_api.svg",
+      "path": "icons/gcp/Category_Icons/data_loss_prevention_api/data_loss_prevention_api.svg",
+      "label": "Data Loss Prevention Api",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "service_discovery.svg",
+      "path": "icons/gcp/Category_Icons/service_discovery/service_discovery.svg",
+      "label": "Discovery",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "identity_and_access_management.svg",
+      "path": "icons/gcp/Category_Icons/identity_and_access_management/identity_and_access_management.svg",
+      "label": "Identity And Access Management",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "identity-aware_proxy.svg",
+      "path": "icons/gcp/Category_Icons/identity-aware_proxy/identity-aware_proxy.svg",
+      "label": "Identity Aware Proxy",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "identity_platform.svg",
+      "path": "icons/gcp/Category_Icons/identity_platform/identity_platform.svg",
+      "label": "Identity Platform",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "key_access_justifications.svg",
+      "path": "icons/gcp/Category_Icons/key_access_justifications/key_access_justifications.svg",
+      "label": "Key Access Justifications",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "key_management_service.svg",
+      "path": "icons/gcp/Category_Icons/key_management_service/key_management_service.svg",
+      "label": "Key Management",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "managed_service_for_microsoft_active_directory.svg",
+      "path": "icons/gcp/Category_Icons/managed_service_for_microsoft_active_directory/managed_service_for_microsoft_active_directory.svg",
+      "label": "Managed For Microsoft Active Directory",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "network_connectivity_center.svg",
+      "path": "icons/gcp/Category_Icons/network_connectivity_center/network_connectivity_center.svg",
+      "label": "Network Connectivity Center",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "network_intelligence_center.svg",
+      "path": "icons/gcp/Category_Icons/network_intelligence_center/network_intelligence_center.svg",
+      "label": "Network Intelligence Center",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "network_security.svg",
+      "path": "icons/gcp/Category_Icons/network_security/network_security.svg",
+      "label": "Network Security",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "network_tiers.svg",
+      "path": "icons/gcp/Category_Icons/network_tiers/network_tiers.svg",
+      "label": "Network Tiers",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "network_topology.svg",
+      "path": "icons/gcp/Category_Icons/network_topology/network_topology.svg",
+      "label": "Network Topology",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "Networking-512-color.png",
+      "path": "icons/gcp/Category_Icons/Networking/PNG/Networking-512-color.png",
+      "label": "Networking",
+      "category": "Networking & Security",
+      "ext": "png",
+      "platform": "gcp"
+    },
+    {
+      "file": "Networking-512-color-rgb.svg",
+      "path": "icons/gcp/Category_Icons/Networking/SVG/Networking-512-color-rgb.svg",
+      "label": "Networking 512 color rgb",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "partner_interconnect.svg",
+      "path": "icons/gcp/Category_Icons/partner_interconnect/partner_interconnect.svg",
+      "label": "Partner Interconnect",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "permissions.svg",
+      "path": "icons/gcp/Category_Icons/permissions/permissions.svg",
+      "label": "Permissions",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "phishing_protection.svg",
+      "path": "icons/gcp/Category_Icons/phishing_protection/phishing_protection.svg",
+      "label": "Phishing Protection",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "policy_analyzer.svg",
+      "path": "icons/gcp/Category_Icons/policy_analyzer/policy_analyzer.svg",
+      "label": "Policy Analyzer",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "premium_network_tier.svg",
+      "path": "icons/gcp/Category_Icons/premium_network_tier/premium_network_tier.svg",
+      "label": "Premium Network Tier",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "private_service_connect.svg",
+      "path": "icons/gcp/Category_Icons/private_service_connect/private_service_connect.svg",
+      "label": "Private Connect",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "private_connectivity.svg",
+      "path": "icons/gcp/Category_Icons/private_connectivity/private_connectivity.svg",
+      "label": "Private Connectivity",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "risk_manager.svg",
+      "path": "icons/gcp/Category_Icons/risk_manager/risk_manager.svg",
+      "label": "Risk Manager",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "SecOps-512-color-rgb.svg",
+      "path": "icons/gcp/Category_Icons/Security Operations/SVG/SecOps-512-color-rgb.svg",
+      "label": "SecOps 512 color rgb",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "secret_manager.svg",
+      "path": "icons/gcp/Category_Icons/secret_manager/secret_manager.svg",
+      "label": "Secret Manager",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "security.svg",
+      "path": "icons/gcp/Category_Icons/security/security.svg",
+      "label": "Security",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "security_command_center.svg",
+      "path": "icons/gcp/Category_Icons/security_command_center/security_command_center.svg",
+      "label": "Security Command Center",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "security_health_advisor.svg",
+      "path": "icons/gcp/Category_Icons/security_health_advisor/security_health_advisor.svg",
+      "label": "Security Health Advisor",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "security_key_enforcement.svg",
+      "path": "icons/gcp/Category_Icons/security_key_enforcement/security_key_enforcement.svg",
+      "label": "Security Key Enforcement",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "SecurityCommandCenter-512-color.svg",
+      "path": "icons/gcp/Category_Icons/Security Command Center/SVG/SecurityCommandCenter-512-color.svg",
+      "label": "SecurityCommandCenter",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "SecurityIdentity-512-color.svg",
+      "path": "icons/gcp/Category_Icons/Security Identity/SVG/SecurityIdentity-512-color.svg",
+      "label": "SecurityIdentity",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "standard_network_tier.svg",
+      "path": "icons/gcp/Category_Icons/standard_network_tier/standard_network_tier.svg",
+      "label": "Standard Network Tier",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "ThreatIntelligence-512-color.svg",
+      "path": "icons/gcp/Category_Icons/Threat Intelligence/SVG/ThreatIntelligence-512-color.svg",
+      "label": "ThreatIntelligence",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "traffic_director.svg",
+      "path": "icons/gcp/Category_Icons/traffic_director/traffic_director.svg",
+      "label": "Traffic Director",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "virtual_private_cloud.svg",
+      "path": "icons/gcp/Category_Icons/virtual_private_cloud/virtual_private_cloud.svg",
+      "label": "Virtual Private Cloud",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "web_risk.svg",
+      "path": "icons/gcp/Category_Icons/web_risk/web_risk.svg",
+      "label": "Web Risk",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "web_security_scanner.svg",
+      "path": "icons/gcp/Category_Icons/web_security_scanner/web_security_scanner.svg",
+      "label": "Web Security Scanner",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "workload_identity_pool.svg",
+      "path": "icons/gcp/Category_Icons/workload_identity_pool/workload_identity_pool.svg",
+      "label": "Workload Identity Pool",
+      "category": "Networking & Security",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_for_marketing.svg",
+      "path": "icons/gcp/Category_Icons/cloud_for_marketing/cloud_for_marketing.svg",
+      "label": "Cloud For Marketing",
+      "category": "Other Services",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "cloud_generic.svg",
+      "path": "icons/gcp/Category_Icons/cloud_generic/cloud_generic.svg",
+      "label": "Cloud Generic",
+      "category": "Other Services",
+      "ext": "svg",
+      "platform": "gcp"
+    },
+    {
+      "file": "container_registry.svg",
+      "path": "icons/gcp/Category_Icons/container_registry/container_registry.svg",
+      "label": "Container Registry",
+      "category": "Other Services",
       "ext": "svg",
       "platform": "gcp"
     }

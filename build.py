@@ -37,6 +37,280 @@ EXTENSIONS = {".svg", ".png", ".webp", ".jpg", ".jpeg"}
 PREFER_SVG = True
 
 
+# ── GCP Category Mapping ───────────────────────────────────────────────────
+# Maps broad category names to a list of explicit GCP folder names.
+GCP_GROUPS = {
+    "AI & Machine Learning": [
+        "advanced_agent_modeling",
+        "agent_assist",
+        "Agents",
+        "AI _ Machine Learning",
+        "ai_hub",
+        "ai_platform",
+        "ai_platform_unified",
+        "automl",
+        "automl_natural_language",
+        "automl_tables",
+        "automl_translation",
+        "automl_video_intelligence",
+        "automl_vision",
+        "contact_center_ai",
+        "dialogflow",
+        "dialogflow_cx",
+        "dialogflow_insights",
+        "document_ai",
+        "genomics",
+        "healthcare_nlp_api",
+        "recommendations_ai",
+        "retail_api",
+        "speech-to-text",
+        "tensorflow_enterprise",
+        "text-to-speech",
+        "Vertex AI",
+        "vertexai",
+        "video_intelligence_api",
+        "visual_inspection",
+        "cloud_inference_api",
+        "cloud_natural_language_api",
+        "cloud_translation_api",
+        "cloud_vision_api"
+    ],
+
+    "Compute, Containers & Serverless": [
+        "AI Hypercomputer",
+        "Anthos",
+        "anthos_config_management",
+        "anthos_service_mesh",
+        "app_engine",
+        "bare_metal_solutions",
+        "batch",
+        "Cloud Run",
+        "cloud_functions",
+        "cloud_gpu",
+        "cloud_run",
+        "cloud_run_for_anthos",
+        "cloud_tpu",
+        "compute_engine",
+        "Compute",
+        "Compute Engine",
+        "container_optimized_os",
+        "Containers",
+        "Distributed Cloud",
+        "game_servers",
+        "GKE",
+        "gke_on-prem",
+        "google_kubernetes_engine",
+        "kuberun",
+        "local_ssd",
+        "persistent_disk",
+        "Hyperdisk",
+        "quantum_engine",
+        "Serverless Computing",
+        "vmware_engine"
+    ],
+
+    "Data, Analytics & Databases": [
+        "AlloyDB",
+        "analytics_hub",
+        "BigQuery",
+        "bigtable",
+        "Business Intelligence",
+        "Cloud Spanner",
+        "Cloud SQL",
+        "Cloud Storage",
+        "cloud_composer",
+        "cloud_data_fusion",
+        "cloud_healthcare_api",
+        "cloud_healthcare_marketplace",
+        "cloud_media_edge",
+        "Cloud Spanner",
+        "cloud_spanner",
+        "cloud_sql",
+        "cloud_storage",
+        "data_catalog",
+        "Data Analytics",
+        "data_labeling",
+        "data_layers",
+        "data_qna",
+        "data_studio",
+        "database_migration_service",
+        "Databases",
+        "dataflow",
+        "datalab",
+        "dataplex",
+        "datapol",
+        "dataprep",
+        "dataproc",
+        "dataproc_metastore",
+        "datashare",
+        "datastore",
+        "datastream",
+        "filestore",
+        "firestore",
+        "Integration Services",
+        "Looker",
+        "Maps & Geospatial",
+        "media_translation_api",
+        "memorystore",
+        "pubsub",
+        "real-world_insights",
+        "Storage",
+        "stream_suite",
+        "transfer",
+        "transfer_appliance"
+    ],
+
+    "Networking & Security": [
+        "access_context_manager",
+        "api",
+        "api_analytics",
+        "api_monetization",
+        "Apigee",
+        "apigee_api_platform",
+        "apigee_sense",
+        "assured_workloads",
+        "binary_authorization",
+        "beyondcorp",
+        "certificate_authority_service",
+        "certificate_manager",
+        "cloud_api_gateway",
+        "cloud_apis",
+        "cloud_armor",
+        "cloud_cdn",
+        "cloud_dns",
+        "cloud_domains",
+        "cloud_ekm",
+        "cloud_endpoints",
+        "cloud_external_ip_addresses",
+        "cloud_firewall_rules",
+        "cloud_hsm",
+        "cloud_ids",
+        "cloud_interconnect",
+        "cloud_load_balancing",
+        "cloud_nat",
+        "cloud_network",
+        "cloud_router",
+        "cloud_routes",
+        "cloud_security_scanner",
+        "cloud_vpn",
+        "connectivity_test",
+        "identity_and_access_management",
+        "identity_platform",
+        "identity-aware_proxy",
+        "key_access_justifications",
+        "key_management_service",
+        "managed_service_for_microsoft_active_directory",
+        "network_connectivity_center",
+        "network_intelligence_center",
+        "network_security",
+        "network_tiers",
+        "network_topology",
+        "Networking",
+        "partner_interconnect",
+        "permissions",
+        "phishing_protection",
+        "policy_analyzer",
+        "premium_network_tier",
+        "private_connectivity",
+        "private_service_connect",
+        "risk_manager",
+        "secret_manager",
+        "Security Command Center",
+        "Security Identity",
+        "Security Operations",
+        "security",
+        "security_command_center",
+        "security_health_advisor",
+        "security_key_enforcement",
+        "service_discovery",
+        "standard_network_tier",
+        "Threat Intelligence",
+        "traffic_director",
+        "virtual_private_cloud",
+        "web_risk",
+        "web_security_scanner",
+        "workload_identity_pool"
+    ],
+
+    "Management, DevOps & Developer Tools": [
+        "administration",
+        "advanced_solutions_lab",
+        "artifact_registry",
+        "asset_inventory",
+        "billing",
+        "catalog",
+        "cloud_asset_inventory",
+        "cloud_audit_logs",
+        "cloud_build",
+        "cloud_code",
+        "cloud_deploy",
+        "cloud_deployment_manager",
+        "cloud_jobs_api",
+        "cloud_logging",
+        "cloud_monitoring",
+        "cloud_ops",
+        "cloud_optimization_ai",
+        "cloud_optimization_ai_-_fleet_routing_api",
+        "cloud_scheduler",
+        "cloud_shell",
+        "cloud_tasks",
+        "cloud_test_lab",
+        "Collaboration",
+        "configuration_management",
+        "connectors",
+        "debugger",
+        "Developer Tools",
+        "developer_portal",
+        "DevOps",
+        "early_access_center",
+        "error_reporting",
+        "eventarc",
+        "fleet_engine",
+        "free_trial",
+        "gce_systems_management",
+        "google_cloud_marketplace",
+        "google_maps_platform",
+        "home",
+        "Hybrid & Multicloud",
+        "iot_core",
+        "iot_edge",
+        "launcher",
+        "Management Tools",
+        "Mandiant",
+        "Marketplace",
+        "Media Services",
+        "migrate_for_anthos",
+        "migrate_for_compute_engine",
+        "Migration",
+        "Mixed Reality",
+        "my_cloud",
+        "Observability",
+        "onboarding",
+        "Operations",
+        "os_configuration_management",
+        "os_inventory_management",
+        "os_patch_management",
+        "partner_portal",
+        "performance_dashboard",
+        "producer_portal",
+        "profiler",
+        "project",
+        "quotas",
+        "release_notes",
+        "runtime_config",
+        "stackdriver",
+        "support",
+        "tools_for_powershell",
+        "trace",
+        "user_preferences",
+        "Web & Mobile",
+        "Web3",
+        "workflows",
+        "financial_services_marketplace",
+        "google_cloud_marketplace"
+    ]
+}
+
 # ── Label cleaning ─────────────────────────────────────────────────────────
 # Trailing/leading size suffixes like _48, -512, -color
 _SIZE  = re.compile(r"[-_](color|\d+)$", re.IGNORECASE)
@@ -78,7 +352,7 @@ def clean_label(stem: str) -> str:
 
 # Folder names that are just packaging/bundle wrappers, not real categories
 _SKIP_FOLDERS = re.compile(
-    r"^(Icons|Resource.Icons[_\s]\S+|Category\s+Icons|PNG|SVG|SVGW?|Light|Dark)$",
+    r"^(Icons|Resource[-_]Icons.*|Category[_\s]+Icons|PNG|SVG|SVGW?|Light|Dark)$",
     re.IGNORECASE,
 )
 
@@ -87,24 +361,47 @@ def extract_category(file: Path, platform_root: Path) -> str:
     """
     Walk the path parts between the platform root and the file,
     skipping known wrapper/bundle folder names, and return the first
-    meaningful directory as the category.
-
-    AWS:   aws/Resource-Icons_04302026/Res_Analytics/foo.svg  → Analytics
-    Azure: azure/Icons/ai + machine learning/foo.svg          → AI + Machine Learning
-    GCP:   gcp/Category Icons/Agents/PNG/foo.png              → Agents
+    meaningful directory as the category. Includes GCP grouping logic.
     """
     parts = file.relative_to(platform_root).parts  # dirs + filename after <platform>/
+    platform_name = platform_root.name.lower()
+    
+    fallback_category = None
 
     for part in parts[:-1]:  # exclude the filename itself
         if _SKIP_FOLDERS.match(part):
             continue
-        # Strip leading "Res_" prefix (AWS category names)
+        
+        # Format the raw folder name for standard AWS/Azure use
         raw = re.sub(r"^Res_", "", part)
         raw = re.sub(r"[-_]", " ", raw).strip()
-        # Title-case if all-lower
-        return raw.title() if raw == raw.lower() else raw
+        raw = raw.title() if raw == raw.lower() else raw
+        
+        if fallback_category is None:
+            fallback_category = raw
+        
+        # If the platform is GCP, apply the bucketing logic
+        if platform_name == "gcp":
+            # Normalize folder name to ignore underscores vs spaces
+            normalized_folder = part.lower().replace("_", " ").replace("-", " ")
+            
+            for broad_category, explicit_names in GCP_GROUPS.items():
+                for name in explicit_names:
+                    normalized_name = name.lower().replace("_", " ").replace("-", " ")
+                    if normalized_name in normalized_folder:
+                        return broad_category
+            
+            # If no match was found, continue checking deeper folders
+            continue
 
-    return "General"
+        # For AWS and Azure, return the first valid directory name
+        return raw
+
+    # If we made it through all folders and found nothing for GCP:
+    if platform_name == "gcp":
+        return "Other Services"
+
+    return fallback_category if fallback_category else "General"
 
 
 # ── Icon discovery ─────────────────────────────────────────────────────────
