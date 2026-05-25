@@ -3,16 +3,11 @@
 A static icon browser for **AWS**, **Azure**, and **GCP** resource icons —
 built with Python + Jinja2, deployed to GitHub Pages.
 
-Click any icon to copy it as an image (or as an `<img>` tag, file path,
-Markdown, or absolute URL) straight to your clipboard.
-
----
+Click any icon to instantly copy it as a PNG image to your clipboard.
 
 ## Live site
 
-```
-https://YOUR_USERNAME.github.io/cloud-icons/
-```
+**[https://shuvechchhasanyal.github.io/cloud-icons/](https://shuvechchhasanyal.github.io/cloud-icons/)**
 
 ---
 
@@ -56,7 +51,7 @@ cloud-icons/
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/YOUR_USERNAME/cloud-icons.git
+git clone https://github.com/shuvechchhasanyal/cloud-icons.git
 cd cloud-icons
 
 # 2. Create and activate a virtual environment (recommended)
@@ -81,10 +76,28 @@ python -m http.server 8080 --directory dist
 
 `build.py` does four things:
 
-1. **Scans** `public/icons/[aws|azure|gcp]/` recursively for `.svg`, `.png`, `.webp` files
-2. **Deduplicates** — when the same icon exists as both PNG and SVG, keeps the SVG
-3. **Renders** `src/templates/index.html.j2` via Jinja2, baking all icon data into the HTML
+1. **Scans** `public/icons/[aws|azure|gcp]/` recursively for `.svg`, `.png`, `.webp`, `.jpg` files
+2. **Deduplicates** — when the same icon exists as both PNG and SVG, the SVG is kept
+3. **Renders** `src/templates/index.html.j2` via Jinja2, baking all icon data directly into the HTML
 4. **Writes** everything to `dist/` — pure static files, no server needed
+
+---
+
+## Using the site
+
+### Copying an icon
+Click any icon card to copy it as a **PNG image** directly to your clipboard. You can then paste it into Figma, Notion, Slack, Google Docs, emails, or anywhere else that accepts images.
+
+> Works in Chrome, Edge, and Safari 16.4+. Firefox 127+ also supports it.
+> On older browsers, the file path is copied as a fallback.
+
+### Filtering
+- **Platform tabs** — filter by AWS, Azure, or GCP
+- **Category dropdown** — drill into a specific service category (e.g. Analytics, Compute, Databases)
+- **Search** — type to filter by icon name across all visible icons; hit `✕` to clear
+
+### Icon backgrounds
+Each icon is displayed on a neutral `#f0f2f5` background tile, so light-coloured and white icons remain visible regardless of the card background.
 
 ---
 
@@ -92,24 +105,9 @@ python -m http.server 8080 --directory dist
 
 1. Drop icon files into the appropriate folder under `public/icons/`
 2. Run `python build.py`
-3. Commit and push — the GitHub Actions workflow redeploys automatically
+3. Commit and push — GitHub Actions rebuilds and redeploys automatically
 
 Supported formats: `.svg` `.png` `.webp` `.jpg`
-
----
-
-## Copy modes
-
-| Mode | What gets copied |
-|---|---|
-| **IMAGE** | The icon as a PNG image — paste directly into Figma, Notion, Slack, docs |
-| **`<img>`** | `<img src="icons/aws/..." alt="EC2" width="48" height="48" />` |
-| **PATH** | `icons/aws/Resource-Icons_04302026/Res_Compute/...svg` |
-| **MD** | `![EC2](icons/aws/...)` |
-| **URL** | `https://YOUR_USERNAME.github.io/cloud-icons/icons/aws/...` |
-
-> **IMAGE copy** works in Chrome, Edge, and Safari 16.4+.
-> Firefox 127+ also supports it. Older browsers fall back to copying the file path.
 
 ---
 
@@ -121,11 +119,6 @@ Every push to `main`:
 1. Installs Python and Jinja2
 2. Runs `python build.py`
 3. Deploys `dist/` to GitHub Pages
-
-To set it up the first time:
-- Go to your repo → **Settings** → **Pages**
-- Set source to **GitHub Actions**
-- Push any commit — the workflow fires and your site goes live
 
 ---
 
